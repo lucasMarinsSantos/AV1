@@ -1,0 +1,5 @@
+export enum NivelPermissao {
+    OPERADOR = 'OPERADOR',
+    ENGENHEIRO = 'ENGENHEIRO',
+    ADMINISTRADOR = 'ADMINISTRADOR'
+}

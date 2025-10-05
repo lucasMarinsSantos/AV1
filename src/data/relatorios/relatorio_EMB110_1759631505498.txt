@@ -1,0 +1,58 @@
+================================================================================
+RELATORIO FINAL DE ENTREGA
+================================================================================
+
+INFORMACOES DA AERONAVE:
+    Codigo: EMB110
+    Modelo: Embraer EMB-110 Bandeirante
+    Tipo: COMERCIAL
+    Capacidade: 8 passageiros
+    Alcance: 1900 km
+    Data de Registro: 15/01/2025
+
+INFORMACOES DO CLIENTE:
+    Nome/Empresa: Lucas
+    Data de Entrega: 03/10/2025
+
+ETAPAS DE PRODUCAO:
+    - Preparacao de Componentes | Ordem 1 | Status CONCLUIDA | Prazo 05/02/2025
+    - Montagem Fuselagem e Asa | Ordem 2 | Status CONCLUIDA | Prazo 10/02/2025
+    - Instalacao Motor Turbohelice | Ordem 3 | Status CONCLUIDA | Prazo 15/02/2025
+    - Sistema Eletrico | Ordem 4 | Status CONCLUIDA | Prazo 18/02/2025
+    - Testes de Sistemas | Ordem 5 | Status CONCLUIDA | Prazo 20/02/2025
+    - Pintura e Acabamento | Ordem 6 | Status CONCLUIDA | Prazo 23/02/2025
+    - Testes de Voo | Ordem 7 | Status CONCLUIDA | Prazo 25/02/2025
+    - Inspecao Final | Ordem 8 | Status CONCLUIDA | Prazo 27/02/2025
+
+PECAS UTILIZADAS:
+    - Motor Turbohelice PT6A | IMPORTADA | Pratt Whitney Canada | Status PRONTA
+    - Helice Hartzell | IMPORTADA | Hartzell Propeller | Status PRONTA
+    - Fuselagem Principal | NACIONAL | Embraer Estruturas | Status PRONTA
+    - Asa Baixa Estrutural | NACIONAL | Embraer Aerodinamica | Status PRONTA
+    - Trem de Pouso Fixo | NACIONAL | Embraer Sistemas | Status PRONTA
+    - Sistema Eletrico Basico | NACIONAL | Embraer Avionica | Status PRONTA
+    - Painel de Instrumentos | NACIONAL | Embraer Avionica | Status PRONTA
+    - Sistema Hidraulico Simples | NACIONAL | Embraer Sistemas | Status PRONTA
+
+TESTES EXECUTADOS:
+    - ELETRICO | Resultado APROVADO | Data 12/02/2025 | Resp. 
+    - HIDRAULICO | Resultado APROVADO | Data 13/02/2025 | Resp. 
+    - AERODINAMICO | Resultado APROVADO | Data 14/02/2025 | Resp. 
+    - ELETRICO | Resultado REPROVADO | Data 15/02/2025 | Resp. 
+    - ELETRICO | Resultado APROVADO | Data 16/02/2025 | Resp. 
+    - HIDRAULICO | Resultado APROVADO | Data 17/02/2025 | Resp. 
+    - AERODINAMICO | Resultado APROVADO | Data 18/02/2025 | Resp. 
+    - ELETRICO | Resultado APROVADO | Data 19/02/2025 | Resp. 
+    - ELETRICO | Resultado APROVADO | Data 04/10/2025 | Resp. Lucas
+
+CERTIFICACOES:
+    - Teste1
+    - Teste2
+
+OBSERVACOES FINAIS:
+    Teste
+
+================================================================================
+Relatorio gerado em: 04/10/2025 as 23:31:45
+Sistema: Aerocode CLI v1.0.0
+================================================================================
